@@ -1,0 +1,3 @@
+-Downloaded data from kaggle datasets
+-analysed datasets
+-created dashborads as in Power BI project.pbix file
